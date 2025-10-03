@@ -31,8 +31,8 @@
 ---
 
 ## 📊 GitHub Stats  
-![Prabal's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight)  
+![Prabal's GitHub stats](https://github-readme-stats.vercel.app/api?username=Prabal-09&show_icons=true&theme=tokyonight)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prabal-09&layout=compact&theme=tokyonight)  
 
 ---
 
