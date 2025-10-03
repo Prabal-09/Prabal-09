@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Prabal Kumar  
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=24&duration=4000&color=00C2FF&lines=CSE+Student;Web+Developer;Blockchain+Learner;Open+Source+Enthusiast)](https://git.io/typing-svg)
+
 ## 🚀 About Me  
 - 🎓 CSE Student | Passionate about **Web Development, Blockchain & Open Source**  
 - 🌱 Currently learning **Blockchain Development & Full Stack Web**  
@@ -24,7 +26,25 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)  
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoCo)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)  
+
+---
+
+## 📊 GitHub Stats  
+![Prabal's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight)  
+
+---
+
+## 🌍 Connect With Me  
+📧 [Email Me](mailto:your-email@example.com) •  
+💼 [LinkedIn](https://www.linkedin.com/in/your-link) •  
+🐦 [Twitter/X](https://twitter.com/your-handle)  
+
+---
+
+✨ _“Code. Learn. Share. Repeat.”_ ✨  
+
 
 <!--
 **Prabal-09/Prabal-09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
